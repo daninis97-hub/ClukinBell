@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cluckin' Bell - GTA's Favorite Fast Food</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+  <header class="hero-section">
+    <div class="logo">
+      <img src="data:image/jpeg;base64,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" alt="Cluckin' Bell Logo" />
+      <h1>Cluckin' Bell</h1>
+      <h3>“Taste the Cock!”</h3>
+    </div>
+  </header>
+
+  <!-- NAVIGAZIONE STICKY -->
+  <div class="et-hero-tabs-container">
+    <a class="et-hero-tab" href="#home">Home</a>
+    <a class="et-hero-tab" href="#menu">Menu</a>
+    <a class="et-hero-tab" href="#offers">Offers</a>
+    <a class="et-hero-tab" href="#locations">Locations</a>
+    <a class="et-hero-tab" href="#contact">Contact</a>
+    <span class="et-hero-tab-slider"></span>
+  </div>
+
+  <!-- SEZIONI -->
+  <main>
+    <section id="home" class="et-slide">
+      <h2>Welcome to Cluckin' Bell</h2>
+      <p>Where every bite tastes like San Andreas! 🍔<br>Serving our signature chicken since 1992.</p>
+    </section>
+
+    <section id="menu" class="et-slide">
+      <h2>Our Menu</h2>
+      <p>From classic Cluckin’ Nuggets to the Big Cock Burger — discover our legendary fast food items.</p>
+      <ul class="menu-list">
+        <li>🐔 Cluckin’ Nuggets - $4.99</li>
+        <li>🍔 Big Cock Burger - $6.99</li>
+        <li>🌮 Chicken Wrap Supreme - $5.49</li>
+        <li>🍟 Fries &amp; Dip - $2.99</li>
+        <li>🥤 Sprunk or E-Cola - $1.49</li>
+      </ul>
+    </section>
+
+    <section id="offers" class="et-slide">
+      <h2>Special Offers</h2>
+      <p>🔥 Limited-time combos and discounts! 🔥</p>
+      <div class="offer-card">
+        <h3>Family Bucket Deal</h3>
+        <p>12 pieces of chicken + 4 fries + 4 drinks for only $19.99</p>
+      </div>
+      <div class="offer-card">
+        <h3>Late Night Special</h3>
+        <p>Buy one Big Cock Burger, get one free after 10PM!</p>
+      </div>
+    </section>
+
+    <section id="locations" class="et-slide">
+      <h2>Find Us in San Andreas</h2>
+      <p>Visit our stores across Los Santos, Las Venturas, and San Fierro.</p>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVqbiJFYK1Q_dsZvBrE430lNxMr_FTSnrf-w&s" alt="Cluckin' Bell San Andreas" class="location-img">
+    </section>
+
+    <section id="contact" class="et-slide">
+      <h2>Contact Us</h2>
+      <p>Want to join the team or share feedback?</p>
+      <p>Email: <a href="mailto:info@cluckinbell.gta">info@cluckinbell.gta</a></p>
+      <p>Phone: (555) CLUCKIN</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Cluckin' Bell — “Don’t Be a Chicken, Taste One!”</p>
+  </footer>
+
+  <script src="sticky-navigation.js"></script>
+</body>
+</html>
